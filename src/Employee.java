@@ -19,7 +19,7 @@ import net.proteanit.sql.DbUtils;
 
 /**
  *
- * @author Hunter Fox
+ * @author Iyed
  */
 public class Employee extends javax.swing.JFrame {
 

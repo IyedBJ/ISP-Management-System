@@ -16,7 +16,7 @@ import net.proteanit.sql.DbUtils;
 
 /**
  *
- * @author Hunter Fox
+ * @author Iyed
  */
 public class Complaint extends javax.swing.JFrame {
 Connection conn;

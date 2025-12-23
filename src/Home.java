@@ -11,7 +11,7 @@ import javax.swing.Timer;
 
 /**
  *
- * @author Hunter Fox
+ * @author Iyed
  */
 public class Home extends javax.swing.JFrame {
 
@@ -126,7 +126,7 @@ ResultSet rs;
         jLabel5.setForeground(new java.awt.Color(51, 51, 255));
         jLabel5.setText("User");
 
-        jLabel7.setIcon(new javax.swing.ImageIcon("C:\\Users\\nitish\\Documents\\NetBeansProjects\\Internet-Service-Provider\\icons\\account.png")); // NOI18N
+        jLabel7.setIcon(new javax.swing.ImageIcon("icons\\account.png")); // NOI18N
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
@@ -176,7 +176,7 @@ ResultSet rs;
                 .addGap(26, 26, 26))
         );
 
-        jLabel9.setIcon(new javax.swing.ImageIcon("C:\\Users\\nitish\\Documents\\NetBeansProjects\\Internet-Service-Provider\\icons\\logomain.png")); // NOI18N
+        jLabel9.setIcon(new javax.swing.ImageIcon("icons\\logomain.png")); // NOI18N
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);

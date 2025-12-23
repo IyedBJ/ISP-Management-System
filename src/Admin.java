@@ -16,7 +16,7 @@ import javax.swing.Timer;
 
 /**
  *
- * @author Hunter Fox
+ * @author Iyed
  */
 public class Admin extends javax.swing.JFrame {
 Connection conn;

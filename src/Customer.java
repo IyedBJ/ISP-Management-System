@@ -14,7 +14,7 @@ import net.proteanit.sql.DbUtils;
 
 /**
  *
- * @author Hunter Fox
+ * @author Iyed
  */
 public class Customer extends javax.swing.JFrame {
 
