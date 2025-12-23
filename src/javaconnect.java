@@ -1,17 +1,16 @@
-import com.mysql.jdbc.Connection;
+import java.sql.Connection;
 import java.sql.DriverManager;
 
-
 public class javaconnect {
-        Connection conn;
-public static java.sql.Connection ConnecrDb(){
-  try{
-     
-     java.sql.Connection conn = DriverManager.getConnection("jdbc:mysql://localhost/isp", "root", "");
-     return conn;
-  } catch(Exception e){
-      
-  }
-        return null;
-}
+    public static java.sql.Connection ConnecrDb() {
+        try {
+            Class.forName("com.mysql.cj.jdbc.Driver");
+            String url = "jdbc:mysql://localhost/isp?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
+            java.sql.Connection conn = DriverManager.getConnection(url, "root", "");
+            return conn;
+        } catch (Exception e) {
+            System.out.println("Connection error: " + e.getMessage());
+            return null;
+        }
+    }
 }
